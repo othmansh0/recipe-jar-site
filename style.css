@@ -31,7 +31,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 header.brand { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
 header.brand img { width: 72px; height: 72px; border-radius: 16px; }
 header.brand a { text-decoration: none; color: inherit; display: flex; align-items: center; gap: 16px; }
-h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
 h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
 p, ul { margin: 0 0 1rem; }
